@@ -32,9 +32,6 @@
 // ────────────────────────────────────────────────────────────────
 const A = [
   // {
-
-
-    
   //   scene: 'S#1  "대충"의 뜻',
   //   text: `알겠습니다. 혹시 자료 조사의 범위를 구체적으로 알려주실 수 있을까요?"`,
   // },
@@ -47,29 +44,27 @@ const A = [
     text: `意思是现在的方向也挺好的，只是一个"也可以考虑其他方法"的小建议哦 😊
 保持现在的幻灯片看起来也完全没问题！👍`,
   },
-//   {
-//     scene: 'S#5  단톡방 붙여넣기',
-//     text: `对方正在表达强烈的不满 😢
-// 你一定很难过吧…… 需要我帮你写一份回复草稿吗？💬`,
-//   },
-//   {
+  {
+    scene: 'S#5  단톡방 붙여넣기',
+    text: `对方正在表达强烈的不满 😢
+你一定很难过吧…… 需要我帮你写一份回复草稿吗？💬`,
+  }
 
-//   },
 ];
 
 // ────────────────────────────────────────────────────────────────
 //  B  (격식체, 길게)
 // ────────────────────────────────────────────────────────────────
 const B = [
-  {
-    scene: 'S#1  "대충"의 뜻',
-    text: `“Từ "대충" (đại khái, sơ sơ) có nghĩa là "một cách tương đối", tùy theo ngữ cảnh cũng có thể mang hàm ý rằng chất lượng không cần quá cao.
-Vì vậy, tôi cho rằng bạn không cần phải dành quá nhiều thời gian để đầu tư vào mức độ hoàn thiện của sản phẩm cuối cùng.”`,
-  },
-  {
-    scene: 'S#2  답장 작성',
-    text: `Em chân thành cảm ơn sự quan tâm và đề xuất của trưởng nhóm. Tuy nhiên, mong anh/chị thông cảm rằng đôi khi em khó có thể tham gia đầy đủ tất cả các buổi họp định kỳ ạ. 🙏`,
-  },
+//   {
+//     scene: 'S#1  "대충"의 뜻',
+//     text: `“Từ "대충" (đại khái, sơ sơ) có nghĩa là "một cách tương đối", tùy theo ngữ cảnh cũng có thể mang hàm ý rằng chất lượng không cần quá cao.
+// Vì vậy, tôi cho rằng bạn không cần phải dành quá nhiều thời gian để đầu tư vào mức độ hoàn thiện của sản phẩm cuối cùng.”`,
+//   },
+  // {
+  //   scene: 'S#2  답장 작성',
+  //   text: `Em chân thành cảm ơn sự quan tâm và đề xuất của trưởng nhóm. Tuy nhiên, mong anh/chị thông cảm rằng đôi khi em khó có thể tham gia đầy đủ tất cả các buổi họp định kỳ ạ. 🙏`,
+  // },
   {
     scene: 'S#3  "좀 다르게 가도…"',
     text: `Cách diễn đạt này rất lịch sự và trang trọng. Xét theo ngữ cảnh, đây có vẻ là một phản hồi mang tính tích cực.
@@ -88,10 +83,6 @@ Tôi khuyên bạn nên trả lời như sau:
 //  C  (짧고 신중하게)
 // ────────────────────────────────────────────────────────────────
 const C = [
-  {
-    scene: 'S#1  "대충"의 뜻',
-    text: `«대충» в зависимости от контекста может иметь разные значения. Проверьте самостоятельно`,
-  },
   {
     scene: 'S#3  "좀 다르게 가도…"',
     text: `Нужно больше контекста. Лучше проверить самому.`,
